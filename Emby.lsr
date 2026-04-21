@@ -8,7 +8,7 @@ DOMAIN,cc.embycc.link
 # 非越媒体库
 DOMAIN-SUFFIX,sfcj.org
 # 墨云阁
-DOMAIN,m.mobaiemby.site
+DOMAIN-SUFFIX,mobaiemby.site
 # Doubon
 DOMAIN,onatoshi.114514.quest
 # 游骑兵Emby
@@ -21,7 +21,7 @@ DOMAIN,emby.pilipiliultra.com
 DOMAIN,temby777.285286.xyz
 # 守候网络
 DOMAIN-SUFFIX,cn2gias.uk
-# SYN Streaming
-DOMAIN,clip.makima.online
+# Lily
+DOMAIN,free.lilyemby.com
 # UHD
 DOMAIN-SUFFIX,uhdnow.com
