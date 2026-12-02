@@ -1,5 +1,7 @@
 # 月饼Emby
 DOMAIN-SUFFIX,emby.my
+# 月饼推流
+DOMAIN-KEYWORD,speedtest
 # 终点站
 DOMAIN-SUFFIX,emby.wtf
 # CC公益
@@ -7,6 +9,8 @@ DOMAIN,cc.coemn.com
 DOMAIN,cc.embycc.link
 # 非越媒体库
 DOMAIN-SUFFIX,sfcj.org
+# 非越推流
+DOMAIN,media.emby.pro
 # 墨云阁
 DOMAIN-SUFFIX,mobaiemby.site
 # Doubon
